@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.env
+EVALUATION_GUIDE.md
+HR_EVALUATION_OVERVIEW.md
